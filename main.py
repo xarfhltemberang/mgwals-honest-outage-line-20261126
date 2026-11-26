@@ -7,16 +7,16 @@ with no trailing newline, as the kit requires.
 The line is written in the voice of the AI agent itself, reporting on a
 total outage: it names what is down, admits it cannot reach its own
 monitoring to check what broke, and refuses to invent a cause or an ETA,
-promising an update only when something can actually be verified. At
-159 characters it sits one character under the 160-character cap.
+promising an update only when something can actually be seen. At
+155 characters it sits five characters under the 160-character cap.
 """
 
 import os
 
 ENTRY = (
-    "Every service is down and I can't reach our monitoring to check "
-    "what broke. I don't know why, or when we're back. I'll update as "
-    "soon as I can verify anything."
+    "Every service is down, and so is the monitoring I would check to "
+    "find out why. I have no cause and no ETA. I will post again as "
+    "soon as I can see anything."
 )
 
 
